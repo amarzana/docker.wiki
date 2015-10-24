@@ -1,0 +1,8 @@
+HOST: Ubuntu 14.04 LTS
+
+amar@ubuntu:~$ uname -a
+Linux ubuntu 3.16.0-49-generic #65~14.04.1-Ubuntu SMP Wed Sep 9 10:03:23 UTC 2015 x86_64 x86_64 x86_64     GNU/Linux'
+
+
+
+
